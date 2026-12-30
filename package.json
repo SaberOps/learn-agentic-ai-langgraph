@@ -1,0 +1,21 @@
+{
+  "name": "learn-agentic-ai-langgraph",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Nodes & Edges: a free, open-source course on AI agents, workflows, LangGraph, RAG and MCP.",
+  "license": "MIT",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "dev": "node scripts/dev.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "@fontsource-variable/overpass": "^6.0.1",
+    "@fontsource-variable/overpass-mono": "^6.0.1",
+    "highlight.js": "^11.13.0",
+    "marked": "^18.4.5"
+  }
+}

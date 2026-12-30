@@ -1,0 +1,19 @@
+<div class="wrap play-wrap">
+<header class="play-head"><h1>Graph builder</h1><p class="lede">Draw a graph, run it, and copy LangGraph code that works.</p></header>
+<div class="play-bar" role="toolbar" aria-label="Graph tools">
+<label>Start from <select id="preset"></select></label>
+<button type="button" id="add">Add node</button>
+<button type="button" id="run" class="button">Run</button>
+<button type="button" id="clear">Clear</button>
+</div>
+<div class="play-grid">
+<div class="board"><svg id="board" role="application" aria-label="Graph canvas"></svg><p class="hint">Drag a node to move it. Drag from its round handle to another node to connect them.</p></div>
+<div class="play-side">
+<section id="inspector" aria-live="polite"></section>
+<section><h2>Run</h2><p id="log">Press Run to follow a request from START.</p></section>
+<section><h2>Checks</h2><ul id="issues"></ul></section>
+</div></div>
+<div class="code"><div class="code-bar"><span>graph.py</span><button type="button" class="copy">Copy</button></div><pre tabindex="0"><code id="output"></code></pre></div>
+<p class="after">New to graphs? Start with <a href="/learn/d1-first-graph/">D1 Your first graph</a>.</p>
+<noscript><p>The graph builder needs JavaScript.</p></noscript>
+</div>

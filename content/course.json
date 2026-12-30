@@ -1,0 +1,15 @@
+{
+  "name": "Nodes & Edges",
+  "tagline": "Learn agentic AI, one station at a time",
+  "description": "A free, open-source course on AI agents, workflows, LangGraph, RAG and MCP. 26 short lessons with step-through diagrams and code that runs without an API key.",
+  "repo": "https://github.com/SaberOps/learn-agentic-ai-langgraph",
+  "url": "https://learn-agentic-ai-langgraph.netlify.app",
+  "lines": [
+    { "id": "a", "name": "Foundations", "about": "What a language model does, what it can see, and how to get reliable output from it." },
+    { "id": "b", "name": "Agents", "about": "Give a model tools, put it in a loop, add memory, and learn when not to." },
+    { "id": "c", "name": "Workflow patterns", "about": "Chains, routers, parallel steps and critic loops: dependable building blocks in plain Python." },
+    { "id": "d", "name": "LangGraph", "about": "State, branches, saved progress, human approval and several agents in one graph." },
+    { "id": "e", "name": "Knowledge & MCP", "about": "Let a model use your own documents, and share tools through an open protocol." },
+    { "id": "f", "name": "Production", "about": "Testing, safety, cost and everything a demo doesn't need but a product does." }
+  ]
+}
